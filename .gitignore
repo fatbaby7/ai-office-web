@@ -1,0 +1,17 @@
+# 비밀값·로컬 산출물
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 테스트 부산물
+node_modules/
+coverage/
+*.log
